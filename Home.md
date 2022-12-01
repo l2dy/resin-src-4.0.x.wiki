@@ -7,3 +7,17 @@ Welcome to the resin-src wiki!
 3. `/usr/share/git/contrib/fast-import/import-tars.perl resin-4.0.{0..66}-src.tar.gz`
 4. `git filter-branch -d <tmpfs mount, e.g. /dev/shm>/.git-rewrite --index-filter 'git rm -r --cached --ignore-unmatch lib ext-lib project-jars webapp-jars win32 win64 *.exe compat/javaee-15.jar aclocal.m4 automake configure'`
 5. Recover folder structure and missing parts.
+
+## Build instructions
+
+### Prerequisites
+
+1. JDK 8, set as `JAVA_HOME`.
+2. Apache Ant.
+3. Autoconf, Automake and Libtool from GNU.
+
+### Pack
+
+```sh
+ant -Dversion=4.0.XX dist
+```
