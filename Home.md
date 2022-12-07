@@ -5,7 +5,7 @@ Welcome to the resin-src wiki!
 1. `git init resin-src && cd resin-src`
 2. Download all resin-4.0.x-src.tar.gz files from https://caucho.com/products/resin/download/gpl.
 3. `/usr/share/git/contrib/fast-import/import-tars.perl resin-4.0.{0..66}-src.tar.gz`
-4. `git filter-branch -d <tmpfs mount, e.g. /dev/shm>/.git-rewrite --index-filter 'git rm -r --cached --ignore-unmatch lib ext-lib project-jars webapp-jars win32 win64 *.exe compat/javaee-15.jar aclocal.m4 automake configure'`
+4. `git filter-branch -d <tmpfs mount, e.g. /dev/shm>/.git-rewrite --index-filter 'git rm -r --cached --ignore-unmatch lib/*.jar ext-lib project-jars webapp-jars win32 win64 *.exe compat/javaee-15.jar aclocal.m4 automake configure'`
 5. Recover folder structure and missing parts.
 
 ## Build instructions
