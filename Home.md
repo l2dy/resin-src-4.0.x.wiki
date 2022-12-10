@@ -22,6 +22,12 @@ Welcome to the resin-src wiki!
 ant -Dversion=4.0.XX dist
 ```
 
+## Eclipse plugin build instructions
+
+```sh
+ant -Dversion=4.0.XX -Declipse.home=/... eclipse2
+```
+
 ## NetBeans plugin build instructions
 
 1. Open `artifacts/netbeans` as a project in Apache Netbeans IDE 16.
