@@ -21,3 +21,9 @@ Welcome to the resin-src wiki!
 ```sh
 ant -Dversion=4.0.XX dist
 ```
+
+## NetBeans plugin build instructions
+
+1. Open `artifacts/netbeans` as a project in Apache Netbeans IDE 16.
+2. Right click on the project and click "Create NBM".
+3. Install the NBM in `artifacts/netbeans/build`.
